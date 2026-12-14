@@ -1,0 +1,42 @@
+# ==========================================================
+# Brain Signal Reader (EEG P300 Speller) - Python libraries
+# Python 3.12 - 3.15 (Windows). tkinter comes with Python (not pip).
+# ==========================================================
+# Libraries (pip install -r requirements.txt reads the lines below):
+pyserial
+numpy
+scipy
+pandas
+scikit-learn
+joblib
+matplotlib
+# optional (only for LSL markers):
+# pylsl
+
+# ==========================================================
+# COPY-PASTE COMMANDS (PowerShell, inside the project folder)
+# ==========================================================
+#
+# --- Step 1: create + activate virtual environment ---
+# Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+# python -m venv .venv
+# .\.venv\Scripts\Activate.ps1
+# python -m pip install --upgrade pip
+#
+# --- Step 2A: install everything from this file (easiest) ---
+# pip install -r requirements.txt
+#
+# --- Step 2B: OR install all libraries in ONE line ---
+# pip install pyserial numpy scipy pandas scikit-learn joblib matplotlib
+#
+# --- Optional library ---
+# pip install pylsl
+#
+# --- Step 3: check (expected output: All imports OK) ---
+# python -c "import serial, numpy, scipy, pandas, sklearn, joblib, matplotlib, tkinter; print('All imports OK')"
+#
+# --- Step 4: see ESP32 COM port ---
+# python -m serial.tools.list_ports
+#
+# --- Save exact versions (optional, run on the working laptop) ---
+# pip freeze > requirements-lock.txt

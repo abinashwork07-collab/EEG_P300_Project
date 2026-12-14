@@ -1,0 +1,2 @@
+time,n_sessions,n_epochs,n_target,auc,balanced_acc,letters_ok,letters_total,verdict
+2026-12-12 22:00,3,2658,482,0.517,0.515,1,54,WEAK
